@@ -1,0 +1,25 @@
+# Gibbous Dial
+
+> A merge puzzle for iPhone, coming soon to the App Store. Set a moon on a ring of a round dial; the ring turns one step and carries its moons along; three moons of one phase that touch fuse into the next phase.
+
+- Status: not released yet. There is no App Store page to link to; the home page will link to it on the day the game is out
+- Eight phases in order: Glint, Sliver, Crescent, Half, Gibbous, Full, Harvest, Eclipse. Clouds take up seats, fuse with nothing, and are blown away by a fusion next to them
+- 72 nights in six watches (Dusk, First Watch, Midnight, Small Hours, Moonset, Before Dawn); each night has a goal such as "Make 2 Gibbous" and is lost when the dial is full
+- Dials from 2 rings of 6 seats to 4 rings of 8; rings turn opposite ways, and some never turn
+- The Long Night: an endless dial played for a score
+- Three helpers, two taps each: Steady (set a moon without the ring turning), Nudge (turn a ring one step), Lift (take a piece off the dial)
+- Nights 1 to 36 and The Long Night are free. Optional: The Small Hours ($2.99, once), nights 37 to 72; Keeper's Kit ($1.99), 3 of each helper; Second Sight ($1.99, once), two moons shown ahead
+- No ads, no account, no data collected; plays offline; no timers, lives or energy
+
+## Pages
+
+- [Home](https://nguyenvanlamm.github.io/gibbous-dial-site/): what the game is and how it plays
+- [Support](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html): contact, rules, helpers, purchases
+- [Privacy](https://nguyenvanlamm.github.io/gibbous-dial-site/privacy.html): what stays on the device
+
+## On the home page
+
+- [How it plays](https://nguyenvanlamm.github.io/gibbous-dial-site/#how): the rule in three steps and the eight phases
+- [Nights](https://nguyenvanlamm.github.io/gibbous-dial-site/#nights): watches, dials, The Long Night, helpers
+- [What it costs](https://nguyenvanlamm.github.io/gibbous-dial-site/#cost): the free nights and the three optional purchases
+- [Questions](https://nguyenvanlamm.github.io/gibbous-dial-site/#questions): six short answers

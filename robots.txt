@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nguyenvanlamm.github.io/gibbous-dial-site/sitemap.xml

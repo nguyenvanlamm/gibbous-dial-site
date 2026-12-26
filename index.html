@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gibbous Dial: a merge puzzle on a turning clock face</title>
+<meta name="description" content="A merge puzzle for iPhone, coming soon. Set a moon on a ring of the dial; the ring turns one step; three moons of one phase that touch fuse into the next. 36 free nights, no ads, no account.">
+<link rel="canonical" href="https://nguyenvanlamm.github.io/gibbous-dial-site/">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="theme-color" content="#E9EBE7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gibbous Dial">
+<meta property="og:title" content="Gibbous Dial: a merge puzzle on a turning clock face">
+<meta property="og:description" content="A merge puzzle for iPhone, coming soon. Set a moon on a ring of the dial; the ring turns one step; three moons of one phase that touch fuse into the next. 36 free nights, no ads, no account.">
+<meta property="og:url" content="https://nguyenvanlamm.github.io/gibbous-dial-site/">
+<meta property="og:image" content="https://nguyenvanlamm.github.io/gibbous-dial-site/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Gibbous Dial beside two screens of the game: a round sage dial of three rings with night-blue moons in its seats, and a dial of 72 nights with a hand on night 14.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nguyenvanlamm.github.io/gibbous-dial-site/assets/og.jpg">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Gibbous Dial", "description": "A merge puzzle for iPhone. Set a moon on a ring of the dial; the ring turns one step; three moons of one phase that touch fuse into the next phase. 72 nights in six watches and an endless Long Night.", "url": "https://nguyenvanlamm.github.io/gibbous-dial-site/", "image": "https://nguyenvanlamm.github.io/gibbous-dial-site/assets/og.jpg", "genre": "Puzzle", "gamePlatform": "iOS", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "inLanguage": "en", "author": {"@type": "Person", "name": "Nguyen Van Lam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/PreOrder"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nights 1 to 36 and The Long Night are free and have no ads. Three optional purchases: The Small Hours ($2.99, once) opens nights 37 to 72; a Keeper's Kit ($1.99) adds 3 Steady, 3 Nudge and 3 Lift; Second Sight ($1.99, once) shows two moons ahead instead of one."}}, {"@type": "Question", "name": "Does it need the internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game plays offline. It talks to the App Store only for prices and purchases."}}, {"@type": "Question", "name": "What happens when the dial is full?", "acceptedAnswer": {"@type": "Answer", "text": "The night is lost and you can try it again at once. There are no lives, timers or energy. A Lift can take one piece off a full dial and let the night go on."}}, {"@type": "Question", "name": "What are the stars for?", "acceptedAnswer": {"@type": "Answer", "text": "The bezel around the dial counts your moves and marks where three stars and two stars end. Stars are a record of how few moves a night took; they open nothing and nothing is sold for them."}}, {"@type": "Question", "name": "What does the game keep about me?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing leaves your iPhone. There is no account, no advertising and no analytics. Progress is saved on the device only."}}, {"@type": "Question", "name": "When is it out?", "acceptedAnswer": {"@type": "Answer", "text": "It is not released yet. This page will link to the App Store on the day it is."}}]}
+</script>
+<link rel="preload" href="assets/m_plus_rounded_1c_300.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:"M PLUS Rounded 1c";font-weight:300;src:url(assets/m_plus_rounded_1c_300.woff) format("woff");font-display:swap}
+@font-face{font-family:"M PLUS Rounded 1c";font-weight:700;src:url(assets/m_plus_rounded_1c_700.woff) format("woff");font-display:swap}
+:root{--plate:#E9EBE7;--plate2:#D9DCD7;--cap:#F6F7F4;--line:#A4A9A4;--night:#17214B;--slate:#454E6B;--sage:#9FB69D;--sage2:#AEC3AB;--sageline:#5E7560;--lume:#F2F5E9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:linear-gradient(180deg,#ECEEEA,var(--plate2)) fixed var(--plate);color:var(--night);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--night);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--night);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"M PLUS Rounded 1c",system-ui,sans-serif;margin:0;text-wrap:balance}
+h1,h2{font-weight:300;text-transform:uppercase;letter-spacing:.09em;line-height:1.12}
+h3,.lab{font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:14px;line-height:1.4}
+p,li{text-wrap:pretty}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;max-width:1040px;margin:0 auto}
+a.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:15px;min-height:48px}
+a.brand img{border-radius:10px;border:1px solid var(--line)}
+nav a{margin-left:20px;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 0;display:inline-block}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+@media(max-width:860px){nav a[href*="#"]{display:none}}
+@media(max-width:480px){nav a{margin-left:14px}a.brand span{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:28px 22px 8px}
+.hero h1{font-size:clamp(34px,5.2vw,62px)}
+.hero h1 span{display:block}
+.lead{font-size:20px;max-width:31em;margin:22px 0 26px}
+.soon{display:inline-block;margin:0;padding:15px 26px;border-radius:999px;background:linear-gradient(180deg,#27367A,#17214B 55%,#121B40);color:var(--lume);font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:15px;box-shadow:0 3px 8px rgba(20,28,56,.3)}
+.facts{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 10px}
+.facts li{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--cap);font-size:15px}
+.phone{display:block;width:100%;max-width:330px;height:auto;margin:0 auto;border-radius:38px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(23,33,75,.22)}
+section{padding:64px 0 0}
+section>h2,.wrap>h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:10px}
+.sub{color:var(--slate);max-width:38em;margin:0 0 26px}
+.plate{background:linear-gradient(180deg,#F6F7F4,#E4E7E2);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 6px 16px rgba(32,40,58,.1)}
+.steps{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px;align-items:center}
+.steps ol{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+.steps li::before{content:counter(s);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 38% 30%,#27367A,#17214B 60%,#121B40);color:var(--lume);font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;font-size:20px}
+.steps li p{margin:4px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid .plate p{margin:8px 0 0}
+.phases{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.phases li{padding:5px 13px;border-radius:999px;background:var(--sage2);border:1px solid var(--sageline);font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}
+.pair figure{margin:0}
+.pair figcaption{color:var(--slate);font-size:15px;text-align:center;margin-top:10px}
+table{border-collapse:collapse;width:100%}
+caption{text-align:left;color:var(--slate);padding-bottom:10px}
+th,td{text-align:left;padding:12px 10px;border-top:1px solid var(--line);vertical-align:top}
+thead th{border-top:0;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+td.price{white-space:nowrap;font-variant-numeric:tabular-nums}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 4px;font-weight:600;min-height:48px;list-style-position:outside}
+details p{margin:0 4px 18px;max-width:40em}
+.close{text-align:center;padding:72px 22px 0}
+.close h2{font-size:clamp(24px,3.8vw,38px);margin-bottom:26px}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:22px 0 44px;color:var(--slate);font-size:15px}
+footer a{display:inline-block;padding:12px 0;margin-right:22px}
+main.read{max-width:680px;margin:0 auto;padding:28px 22px 0}
+main.read h1{font-size:clamp(32px,6vw,52px);margin-bottom:6px}
+main.read h2{font-size:24px;letter-spacing:.07em;margin:36px 0 8px}
+main.read .muted{color:var(--slate)}
+main.read li{margin:4px 0}
+@media(max-width:860px){.hero,.steps{grid-template-columns:1fr}.hero{padding-top:8px}.grid{grid-template-columns:1fr}.phone{max-width:290px}}
+@media(max-width:560px){.pair{grid-template-columns:1fr}th:nth-child(2),td:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="./"><img src="assets/icon.png" width="40" height="40" alt=""><span>Gibbous Dial</span></a>
+<nav aria-label="Pages">
+<a href="./#how" aria-current="page">How it plays</a><a href="./#nights" aria-current="page">Nights</a><a href="./#cost" aria-current="page">Cost</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main>
+<div class="wrap hero">
+<div>
+<h1><span>Set a moon.</span><span>The ring turns.</span></h1>
+<p class="lead">Gibbous Dial is a merge puzzle on a clock face. Three moons of one phase that touch fuse into the next, and every move turns the ring you played on, so what touches now may not touch next turn.</p>
+<p class="soon">Coming soon to the App Store</p>
+<ul class="facts"><li>For iPhone</li><li>36 free nights</li><li>No ads</li><li>No account</li><li>Plays offline</li></ul>
+</div>
+<img class="phone" src="assets/game.webp" srcset="assets/game.webp 1x, assets/game@2x.webp 2x" width="390" height="844" alt="The game: a round sage dial of three rings and eight seats each, night-blue moons of several phases in the seats, the goal Make 2 Gibbous on an arc above it, and three round helper buttons below." fetchpriority="high">
+</div>
+
+<section id="how"><div class="wrap">
+<h2>How it plays</h2>
+<p class="sub">The board is round. Rings of seats sit around a hub, and neighbours change every time a ring moves.</p>
+<div class="steps">
+<img class="phone" src="assets/lesson.webp" srcset="assets/lesson.webp 1x, assets/lesson@2x.webp 2x" width="390" height="844" alt="Night 1: a small dial of two rings, the waiting moon in the middle, one seat marked to tap." loading="lazy" decoding="async">
+<ol>
+<li><div><h3>Set the moon</h3><p>The moon in the middle of the dial is waiting. Tap an empty seat and it is set there. A small window at the top of the rim shows the moon that comes next.</p></div></li>
+<li><div><h3>The ring turns</h3><p>The ring you set it on turns one step and carries every moon on it along. The marks between the seats point the way it turns, so a move can be read before it is made.</p></div></li>
+<li><div><h3>Three fuse</h3><p>Three or more moons of one phase that touch, along a ring or across two rings, fuse into the next phase. One move can set off several fusions, one after another.</p></div></li>
+</ol>
+</div>
+<ul class="phases" aria-label="The eight phases, in order"><li>Glint</li><li>Sliver</li><li>Crescent</li><li>Half</li><li>Gibbous</li><li>Full</li><li>Harvest</li><li>Eclipse</li></ul>
+<p class="sub" style="margin-top:14px">Each night asks for something, such as <em>Make 2 Gibbous</em>. Clouds take up seats and fuse with nothing; a fusion next to a cloud blows it away. If the dial fills before the goal is met, the night is lost and can be tried again at once.</p>
+</div></section>
+
+<section id="nights"><div class="wrap">
+<h2>Seventy-two nights</h2>
+<p class="sub">Six watches of twelve nights each: Dusk, First Watch, Midnight, Small Hours, Moonset, Before Dawn.</p>
+<div class="grid">
+<div class="plate"><h3>Dials that differ</h3><p>From two rings of six seats to four rings of eight. Some rings turn opposite ways; from Midnight on, some never turn at all and carry screw heads instead of marks.</p></div>
+<div class="plate"><h3>The Long Night</h3><p>One dial, no goal, played for a score until it is full. It opens when Dusk is cleared, and a long run left unfinished is kept apart from the night you are on.</p></div>
+<div class="plate"><h3>Three helpers</h3><p><strong>Steady</strong> sets a moon without the ring turning. <strong>Nudge</strong> turns a ring one step with nothing set. <strong>Lift</strong> takes a moon or a cloud off the dial. Each takes two taps: the first says what it will do. You start with one of each and earn more on first clears.</p></div>
+<div class="plate"><h3>No hurry</h3><p>No timers, lives or energy. The bezel counts your moves and marks where three stars and two stars end. A night left half-way is kept and picked up where it was. Sound can be turned off.</p></div>
+</div>
+<div class="pair">
+<figure><img class="phone" src="assets/home.webp" srcset="assets/home.webp 1x, assets/home@2x.webp 2x" width="390" height="844" alt="Home: a dial of 72 nights in six watches with a hand pointing at night 14, Begin on the hub, and the key of The Long Night below." loading="lazy" decoding="async"><figcaption>Home is a dial of the 72 nights, with a hand on tonight.</figcaption></figure>
+<figure><img class="phone" src="assets/won.webp" srcset="assets/won.webp 1x, assets/won@2x.webp 2x" width="390" height="844" alt="A night cleared: two of three stars on a plate under the dial, the move count, and the keys Home and Start over." loading="lazy" decoding="async"><figcaption>The plate at the end says what the night took.</figcaption></figure>
+</div>
+</div></section>
+
+<section id="cost"><div class="wrap">
+<h2>What it costs</h2>
+<p class="sub">Nights 1 to 36 and The Long Night are free, with no ads. Three purchases are there if you want them; none is needed to clear the free nights.</p>
+<div class="plate">
+<table>
+<caption>Prices in US dollars; the App Store shows the price in your country.</caption>
+<thead><tr><th scope="col">Purchase</th><th scope="col">Kind</th><th scope="col">What it gives</th><th scope="col">Price</th></tr></thead>
+<tbody>
+<tr><th scope="row">The Small Hours</th><td>Once</td><td>Three more watches: nights 37 to 72. Night 37 can be played at once; the rest open in order.</td><td class="price">$2.99</td></tr>
+<tr><th scope="row">Keeper's Kit</th><td>Each time</td><td>3 Steady, 3 Nudge and 3 Lift.</td><td class="price">$1.99</td></tr>
+<tr><th scope="row">Second Sight</th><td>Once</td><td>See two moons ahead instead of one, for good.</td><td class="price">$1.99</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="questions"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>What does it cost?</summary><p>Nights 1 to 36 and The Long Night are free and have no ads. Three optional purchases: The Small Hours ($2.99, once) opens nights 37 to 72; a Keeper's Kit ($1.99) adds 3 Steady, 3 Nudge and 3 Lift; Second Sight ($1.99, once) shows two moons ahead instead of one.</p></details>
+<details><summary>Does it need the internet?</summary><p>No. The game plays offline. It talks to the App Store only for prices and purchases.</p></details>
+<details><summary>What happens when the dial is full?</summary><p>The night is lost and you can try it again at once. There are no lives, timers or energy. A Lift can take one piece off a full dial and let the night go on.</p></details>
+<details><summary>What are the stars for?</summary><p>The bezel around the dial counts your moves and marks where three stars and two stars end. Stars are a record of how few moves a night took; they open nothing and nothing is sold for them.</p></details>
+<details><summary>What does the game keep about me?</summary><p>Nothing leaves your iPhone. There is no account, no advertising and no analytics. Progress is saved on the device only.</p></details>
+<details><summary>When is it out?</summary><p>It is not released yet. This page will link to the App Store on the day it is.</p></details>
+
+</div></section>
+
+<div class="close">
+<h2>Eight phases, seventy-two nights, one turning dial.</h2>
+<p class="soon">Coming soon to the App Store</p>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<p><a href="support.html">Support</a><a href="privacy.html">Privacy</a></p>
+<p>Gibbous Dial is a game by Nguyen Van Lam. Typeface: M PLUS Rounded 1c, SIL Open Font License 1.1 (<a href="assets/m_plus_rounded_1c_ofl.txt" style="padding:0;margin:0">licence</a>). Pictures are screens of the game.</p>
+</div>
+</footer>
+</body>
+</html>
