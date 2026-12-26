@@ -92,6 +92,11 @@ main.read h1{font-size:clamp(32px,6vw,52px);margin-bottom:6px}
 main.read h2{font-size:24px;letter-spacing:.07em;margin:36px 0 8px}
 main.read .muted{color:var(--slate)}
 main.read li{margin:4px 0}
+main.read ul{padding-left:1.3em}
+.jump,.links{list-style:none;padding:0!important;margin:14px 0 0}
+.jump{display:flex;flex-wrap:wrap;gap:0 22px}
+.jump li,.links li{margin:0!important}
+.jump a,.links a,a.tap{display:inline-block;padding:12px 0}
 @media(max-width:860px){.hero,.steps{grid-template-columns:1fr}.hero{padding-top:8px}.grid{grid-template-columns:1fr}.phone{max-width:290px}}
 @media(max-width:560px){.pair{grid-template-columns:1fr}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}tbody tr{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:14px 0;border-top:1px solid var(--line)}tbody th,tbody td{display:block;padding:0;border:0}tbody th{grid-area:1/1}td.price{grid-area:1/2;font-weight:600}tbody td:nth-child(2){grid-area:2/1/auto/-1;color:var(--slate);font-size:15px;text-transform:lowercase}tbody td:nth-child(2)::before{content:"Bought ";text-transform:none}tbody td:nth-child(3){grid-area:3/1/auto/-1;margin-top:4px}}
 </style>
@@ -106,7 +111,7 @@ main.read li{margin:4px 0}
 <main class="read">
 <h1>Page not found</h1>
 <p>There is no page at this address. The game's pages are:</p>
-<ul>
+<ul class="links">
 <li><a href="/gibbous-dial-site/">Home</a>: what the game is and how it plays</li>
 <li><a href="/gibbous-dial-site/support.html">Support</a>: contact, rules, helpers, purchases</li>
 <li><a href="/gibbous-dial-site/privacy.html">Privacy</a>: what stays on the device</li>

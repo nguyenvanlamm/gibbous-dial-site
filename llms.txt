@@ -17,6 +17,14 @@
 - [Support](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html): contact, rules, helpers, purchases
 - [Privacy](https://nguyenvanlamm.github.io/gibbous-dial-site/privacy.html): what stays on the device
 
+## On the support page
+
+- [Contact](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html#contact): questions and problem reports go to the public GitHub issues page
+- [How to play](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html#how-to-play): the rules in seven lines
+- [Helpers](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html#helpers): Steady, Nudge and Lift, and how more are earned
+- [Purchases](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html#purchases): the three purchases, Restore purchases, refunds
+- [Progress](https://nguyenvanlamm.github.io/gibbous-dial-site/support.html#progress): what is saved on the device and what Restore brings back
+
 ## On the home page
 
 - [How it plays](https://nguyenvanlamm.github.io/gibbous-dial-site/#how): the rule in three steps and the eight phases
