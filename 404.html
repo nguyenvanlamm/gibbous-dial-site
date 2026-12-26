@@ -37,14 +37,15 @@ h1,h2{font-weight:300;text-transform:uppercase;letter-spacing:.09em;line-height:
 h3,.lab{font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:14px;line-height:1.4}
 p,li{text-wrap:pretty}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;max-width:1040px;margin:0 auto}
+header.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:12px;padding:14px 22px;max-width:1040px;margin:0 auto}
+nav{margin-left:auto}
 a.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:15px;min-height:48px}
 a.brand img{border-radius:10px;border:1px solid var(--line)}
 nav a{margin-left:20px;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 0;display:inline-block}
 nav a:hover{text-decoration:underline}
 nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
-@media(max-width:860px){nav a[href*="#"]{display:none}}
-@media(max-width:480px){nav a{margin-left:14px}a.brand span{display:none}}
+@media(max-width:760px){nav a[href$="#how"]{display:none}}
+@media(max-width:600px){nav a{margin-left:10px;font-size:12px;padding:15px 0}a.brand span{display:none}}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:28px 22px 8px}
 .hero h1{font-size:clamp(34px,5.2vw,62px)}
 .hero h1 span{display:block}
